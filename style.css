@@ -7,6 +7,7 @@ body {
   background-color: hsl(0, 0%, 8%);
   font-family: "inter", sans-serif;
   line-height: 2.5;
+  margin: 10% auto;
 }
 .profile {
   color: hsl(0, 0%, 100%);
@@ -22,7 +23,15 @@ p {
   font-size: 20px;
 }
 img {
+  margin-top: 10px;
   border-radius: 100%;
+  border: 1px solid black;
+  transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+img:hover {
+  border: 1px solid white;
+  transform: scale(1.2);
+  box-shadow: 0 10px 10px 0 rgba(255, 255, 255, 0.2);
 }
 .container {
   background-color: hsl(0, 0%, 12%);
@@ -30,10 +39,9 @@ img {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  height: 100% auto;
   width: 500px;
   border-radius: 10px;
-  margin: 50% auto;
+  margin: 5% auto;
 }
 nav {
   display: flex;
@@ -53,11 +61,14 @@ nav > a {
   text-align: center;
   width: 400px;
   font-weight: bold;
+  transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
 }
 nav > a:hover {
   background: white;
   color: black;
   font-weight: bolder;
+  transform: scale(1.2);
+  box-shadow: 0 10px 10px 0 rgba(0, 0, 0, 0.2);
 }
 .attribution {
   font-size: 11px;
